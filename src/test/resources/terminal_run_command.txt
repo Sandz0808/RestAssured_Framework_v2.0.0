@@ -30,6 +30,7 @@ allure generate target/allure-results --single-file --output target/allure-repor
 # Generate HTML report
 allure generate target/allure-results --single-file --output target/allure-report
 allure generate target/allure-results --single-file --output target/allure-report --clean
+
 Output in target/allure-report/index.html
 
 
@@ -82,10 +83,19 @@ Get-Content .\allure-history\history\history-trend.json
 allure open .\target\allure-report
 
 
+===== ITO NA ANG GAGAMITIN FOR REPORT GENERATION  HINDI NA YONG SA TAAS  AUTOMATIC NA ITO===============
+
 // For the automatic report generation + archive, use:
 
+STEP 1: RUN THE TEST
 mvn clean verify -Dapp=plaid -Dconfig=staging -Dgroups=plaid
 mvn clean verify -Dconfig=staging -Dgroups=test
+
+STEP 2: GENERATE THE REPORT
+allure generate target/allure-results --clean -o target/allure-report
+
+STEP 3:
+CHECK THE REPORT
 
 //
 https://sandz0808.github.io/RestAssured_Framework_v2.0.0/test-summary.json

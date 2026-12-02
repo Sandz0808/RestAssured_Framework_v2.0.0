@@ -194,6 +194,10 @@ public class Hooks extends RequestSpecs {
             return "contactlist";
         }
 
+        if (className.toLowerCase().contains(".ap.")) {
+            return "ap";
+        }
+
         /*
          * Fallback only for tests that don't belong to
          * either application package.
@@ -286,8 +290,8 @@ public class Hooks extends RequestSpecs {
     @AfterSuite(alwaysRun = true)
     public void afterSuite() {
 
-        log.info("======================================================");
+        log.info("====================================================== ");
         log.info("FRAMEWORK EXECUTION FINISHED");
-        log.info("======================================================");
+        log.info("====================================================== ");
     }
 }

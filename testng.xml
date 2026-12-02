@@ -46,6 +46,13 @@
             <package name="com.cheq.application.tests.plaid.linktoken"/>
             <package name="com.cheq.application.tests.plaid.auth"/>
             <package name="com.cheq.application.tests.plaid.transactions"/>
+
+            <!-- =============== AP =================== -->
+            <package name="com.cheq.application.tests.meterpal.authanduserv2"/>
+            <package name="com.cheq.application.tests.meterpal.memeterreader"/>
+
+
+
         </packages>
 
     </test>

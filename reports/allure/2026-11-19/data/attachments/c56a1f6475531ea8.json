@@ -1,0 +1,173 @@
+{
+    "content": [
+        {
+            "activityLogId": "1881",
+            "creationDttm": "2026-11-15 18:21:03",
+            "activity": "RESEQUENCE BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Interval: 10 "
+        },
+        {
+            "activityLogId": "1880",
+            "creationDttm": "2026-11-15 18:21:00",
+            "activity": "DOWNLOAD BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Count: 0 "
+        },
+        {
+            "activityLogId": "1879",
+            "creationDttm": "2026-11-15 17:47:23",
+            "activity": "RESEQUENCE BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Interval: 10 "
+        },
+        {
+            "activityLogId": "1878",
+            "creationDttm": "2026-11-15 17:46:14",
+            "activity": "RESEQUENCE BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Interval: 10 "
+        },
+        {
+            "activityLogId": "1877",
+            "creationDttm": "2026-11-15 17:35:18",
+            "activity": "RESEQUENCE BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Interval: 10 "
+        },
+        {
+            "activityLogId": "1876",
+            "creationDttm": "2026-11-15 16:57:50",
+            "activity": "RESEQUENCE BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Interval: 10 "
+        },
+        {
+            "activityLogId": "1875",
+            "creationDttm": "2026-11-15 16:57:42",
+            "activity": "RESEQUENCE BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Interval: 10 "
+        },
+        {
+            "activityLogId": "1874",
+            "creationDttm": "2026-11-15 16:53:28",
+            "activity": "DOWNLOAD BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Count: 0 "
+        },
+        {
+            "activityLogId": "1873",
+            "creationDttm": "2026-11-15 16:34:21",
+            "activity": "DOWNLOAD BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Count: 0 "
+        },
+        {
+            "activityLogId": "1872",
+            "creationDttm": "2026-11-15 16:27:49",
+            "activity": "DOWNLOAD BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Count: 0 "
+        },
+        {
+            "activityLogId": "1871",
+            "creationDttm": "2026-11-15 16:10:11",
+            "activity": "DOWNLOAD BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Count: 0 "
+        },
+        {
+            "activityLogId": "1870",
+            "creationDttm": "2026-11-14 18:27:51",
+            "activity": "DOWNLOAD BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Count: 0 "
+        },
+        {
+            "activityLogId": "1869",
+            "creationDttm": "2026-11-14 18:20:29",
+            "activity": "DOWNLOAD BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Count: 0 "
+        },
+        {
+            "activityLogId": "1868",
+            "creationDttm": "2026-11-13 17:40:27",
+            "activity": "RESEQUENCE BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Interval: 10 "
+        },
+        {
+            "activityLogId": "1867",
+            "creationDttm": "2026-11-13 17:25:34",
+            "activity": "ASSIGN BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Meter Reader: 0000452"
+        },
+        {
+            "activityLogId": "1866",
+            "creationDttm": "2026-11-13 17:25:34",
+            "activity": "ASSIGN BOOK",
+            "bookNo": "1004",
+            "meterReaderCode": "83333",
+            "meterReaderName": "Jayron Bato",
+            "remarks": "Meter Reader: 83333"
+        }
+    ],
+    "pageable": {
+        "pageNumber": 0,
+        "pageSize": 50,
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+        },
+        "offset": 0,
+        "paged": true,
+        "unpaged": false
+    },
+    "last": true,
+    "totalElements": 16,
+    "totalPages": 1,
+    "first": true,
+    "size": 50,
+    "number": 0,
+    "sort": {
+        "empty": true,
+        "sorted": false,
+        "unsorted": true
+    },
+    "numberOfElements": 16,
+    "empty": false
+}

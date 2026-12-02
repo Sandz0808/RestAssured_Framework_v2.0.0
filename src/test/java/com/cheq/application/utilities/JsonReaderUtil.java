@@ -31,8 +31,8 @@ public class JsonReaderUtil {
 
     // HELPER FOR JASON FILE IN NODE
     // USAGE: String email = JsonReaderUtil.getDataNOde("userLogin", "ValidCredential", "email");
-    public static String getDataNOde(String fileName, String objectName,  String key) {
-        return readDataNode("testdata", fileName, objectName, key);
+    public static String getDataNOde(String folder, String fileName, String objectName,  String key) {
+        return readDataNode(folder, fileName, objectName, key);
     }
 
 

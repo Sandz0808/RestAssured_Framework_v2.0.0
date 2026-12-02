@@ -44,7 +44,7 @@
     <inspection_tool class="groupsTestNG" enabled="true" level="WARNING" enabled_by_default="true">
       <option name="groups">
         <value>
-          <list size="17">
+          <list size="20">
             <item index="0" class="java.lang.String" itemvalue="smoke" />
             <item index="1" class="java.lang.String" itemvalue="test" />
             <item index="2" class="java.lang.String" itemvalue="user" />
@@ -62,6 +62,9 @@
             <item index="14" class="java.lang.String" itemvalue="runAll" />
             <item index="15" class="java.lang.String" itemvalue="critical" />
             <item index="16" class="java.lang.String" itemvalue="Regression" />
+            <item index="17" class="java.lang.String" itemvalue="" />
+            <item index="18" class="java.lang.String" itemvalue="ap" />
+            <item index="19" class="java.lang.String" itemvalue="mobileap" />
           </list>
         </value>
       </option>

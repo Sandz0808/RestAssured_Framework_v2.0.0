@@ -10,7 +10,4 @@ public class PlaidEndpointConstant {
     public static final String CREATE_PROCESSOR_TOKEN = "/sandbox/processor_token/create";
     public static final String CREATE_PUBLIC_TOKEN = "/sandbox/public_token/create";
 
-
-
 }
-// /sandbox/public_token/create

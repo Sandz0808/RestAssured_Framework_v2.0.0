@@ -1,10 +1,31 @@
 {
-  "user" : {
-    "_id" : "6a4ef4a486872400154cc193",
-    "firstName" : "Test",
-    "lastName" : "User",
-    "email" : "sjimena@faker.com",
-    "__v" : 827
+  "tokens" : {
+    "idToken" : "eyJraWQiOiJoM0Evd091NGkzVHJSUVZrRkhtV3dXcWZJWFFTMzRleUtHbFovTVR1NmxZPSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJiOTNhNjU4Yy0yMGYxLTcwMTMtZDZkMC0wNmZhNjJkZTdkYTUiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiYW1yIjpbInB3ZCJdLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb20vYXAtc291dGhlYXN0LTFfUkM4SnNQMWJvIiwiY29nbml0bzp1c2VybmFtZSI6IjAxLTgzMzMzIiwiZ2l2ZW5fbmFtZSI6IkpheXJvbiIsIm9yaWdpbl9qdGkiOiIwODc4NmM5YS1mMTA1LTQ1MjAtODIxNi1lODFiOTYyMTk5YTQiLCJhdWQiOiIzbHBuZzJybTZmYm1qZWU5Njhoa2hqMXJnNiIsImFjciI6InVybjpjb2duaXRvOmxvYToxIiwiY3VzdG9tOmdlbmVyYXRpb24tY29kZSI6IjgzMzMzIiwidG9rZW5fdXNlIjoiaWQiLCJjdXN0b206ZHUiOiJETFBDIiwiYXV0aF90aW1lIjoxNzk0NjU4NjMzLCJuYW1lIjoiSmF5cm9uIEJhdG8iLCJwaG9uZV9udW1iZXIiOiIrNjMwOTk5OTk5OTk5OSIsImV4cCI6MTc5NDY2MjIzMywiY3VzdG9tOnJvbGUiOiJbXCJtcnNfYXBkdV9hZG1pblwiXSIsImlhdCI6MTc5NDY1ODYzMywiZmFtaWx5X25hbWUiOiJCYXRvIiwianRpIjoiNDZkZTU1MjItYmM2OC00N2I4LTg2Y2UtMTg3NDU3NTc1NWJjIiwiZW1haWwiOiJqYXlyb24uYmF0b19jaGVxc3lzdGVtc0BhYm9pdGl6cG93ZXIuY29tIn0.QnlxX8rRT_HvKkgVzunTW9JBaJVBOSLGJV4POLaD7QJ9bY780RBSsk8NoRQRtVIBsZZRSf7ZkaYthGQVMtAlL9AvZaS0WbVGoh-1Bo1fpG77UsH_2xIP1ymua1oWMR917C540dpYdoH2HAtbmWXIIfzaszp0FnDcB62IcofF1a0XYLkPLfE-mYUYfSyuwupEeGidfzcWHdHobe3DzIBKGuLEKJVnib3In-GP2eLeQSm25vTca8qhXoYVLIWKnGSaEXcaT3ajAioPvHP85Gk2sGZ_znN7lT2TumY0WRpvveozA_Mu3WYT7AY9NuwfnzLfnTPtTj6s6j_T2smOinzbkQ",
+    "accessToken" : "eyJraWQiOiJ1TEtNeElwTXNRb2pjV0tpcm1WVHNPclBBanNxWWpWTzMwUEhsMEF5bkw4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJiOTNhNjU4Yy0yMGYxLTcwMTMtZDZkMC0wNmZhNjJkZTdkYTUiLCJkZXZpY2Vfa2V5IjoiYXAtc291dGhlYXN0LTFfYjFkOGUyNTctYWJiNy00YTE4LWE5YTQtOGZmODYwYTUyYjQwIiwiYW1yIjpbInB3ZCJdLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLmFwLXNvdXRoZWFzdC0xLmFtYXpvbmF3cy5jb20vYXAtc291dGhlYXN0LTFfUkM4SnNQMWJvIiwiY2xpZW50X2lkIjoiM2xwbmcycm02ZmJtamVlOTY4aGtoajFyZzYiLCJvcmlnaW5fanRpIjoiMDg3ODZjOWEtZjEwNS00NTIwLTgyMTYtZTgxYjk2MjE5OWE0IiwiYWNyIjoidXJuOmNvZ25pdG86bG9hOjEiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzY29wZSI6ImF3cy5jb2duaXRvLnNpZ25pbi51c2VyLmFkbWluIiwiYXV0aF90aW1lIjoxNzk0NjU4NjMzLCJleHAiOjE3OTQ2NjIyMzMsImlhdCI6MTc5NDY1ODYzMywianRpIjoiNmEyODkzNjctZGU0Mi00OTExLTlmMDAtYWFkNzlkOWRhZmZjIiwidXNlcm5hbWUiOiIwMS04MzMzMyJ9.ePuTLWRfPhDYjJaHygEeeqHQ8_XKlU8yoSn0H8rbN00yj57y4cZugGbv5CXnZZxkS6HGe9TpiW43haB1lKlGDZSQhzf3rofzvPpZ34XfUUyPSvx8jYIhLqqC5D28DZOa6w8Pa0cY3nG3fd8r7UZ7kybbAtOxL3qhZbtENF8IJZc5qCcKSBaC3N5ylmxkKltoGD4OmYurrPguv4aLNKEZMg9AJjiyRjwXTOOtwkV9mMWiKuAT1qWkPPsTDT8r2sEPAAg6Oo5Ge6ArN6CxJ_0-CENHfzclD9DXq2nzf6VxJOxzi5ddQendlWbXnJvrwOToO1Ee6aGXMPSs9Q3DNy-7tg",
+    "refreshToken" : "eyJjdHkiOiJKV1QiLCJlbmMiOiJBMjU2R0NNIiwiYWxnIjoiUlNBLU9BRVAifQ.Js9S7vnC-u5Qpq9oWY76sbnspaVTnY1tCa0SN8UuQNVpx7mI3E-3cdStnSLs-nhAMnQfj-J-krDT_59fGiPqbU-Vw4B9dAJWhVDgDriaEITgeolJJlEkLJ-hXRojUR0lVmsloUyOmqcRL-BeG3p3TWT1b0W_S-DKuvniM4foqi8Wjq0bdCWltBX2ZfDyE-JWuY7o9s4suqSQYv00m8QXWg-9JcP5opInEb2QuFKbdwqh1YCF7WlSm7hgVdcANPOCaf8u6NX9VjW27i2iWL8C9rzK1cqRrz8UItwszrMm-wLM_jzdHgx1gY87Q-tpECu-S_eLQfSA97dLf_uCCLvBkA.YfuC1qjXCat1UsTw.C10yccS1aMFAePPJn_wo3kf1L8tSP1OyI4Y4tjkRegmc0DUteYtM12MIvaAVCilZcCuNorNsCp581FHId3CoojqgertIpXHakJNi89kQY6QimPYg70BBhaK7AOcGYrLgZfqtcDhEWK0Iib4IPQlwc30G-50UPeFGi6wpSFMEycPkkQvAj6GtbnZPRFsx4F8LJ5diWnJ6w8p4Tci32r6D7wDJVwcXolBCPH_6LCoEYQ-nB5M5IEuo8XvITcibBsM47MQfTwGNArH5yX_Q599RwWRAfW79lqpE5tyMWeK2vgTYxc5pBn7Qr7J8myQoqbvbvXP3MnuRLunaMvrAfhTqtlyGDMQZN0rWxipUB10n1xt3sfkOM5YHxZNp2pPI7Y6SOdWbA8EtVySjoI-tDNVE33_C81KV9pJX61VEtnELBj2NlhwtXqrdhBNKRQgOab3GLf96qx9nf4TUHi1EgMVZhIapD-MuUV1rYYr-JbZnHSoBgz-rh3FyrWGMm_6p3IT-H72Ht4vXZDvr5mMmE0wqlvvlFlmYDXKyULUib66seeNA2fOTbVYSrWbYrNb_3ii4G1RB3tIm9O_FGa4aLPdLBy6ekGNM8iVqGu_l95uP7XRchOjPE5B4_14Z-Wk1pGwSPEF9XHovO0BmBWs9DsxR04bjOb4O8Q9aB1l1XLiARd8xGdwrUTb_mI-9oqDb5lE7IhlLmmJREx-BAh1xrntcVhA7FHQaQ99pPgeaTia06OsVYyAzDjwVUJy6C7IRUyJpTrSoEn549PzbvYnhIT7meeGy0f2LdtsrYSAoXHpntGTGq-JswCrSG1Ur-9wQXzLPAjvp9VcYW34Xu-TKQGzF6CFzjsQLdRVe0IVSSJ1_rtDd-rmHtIy8UMwiIxlGnlwa_GPNxUwJnBWy2wkW2V1MBJoDQj7eurUaqkt6BNEF8n74rCdSwXGHMCkd1Pxy5ladYbhDIp0lNlqJpiIrrSWoldM7II7AX49siUUjLDTh1_RsMoBFI7z0WEKGydHn9MMChWdQA2gWtzBw0Zc0xDHsnA9YBzp4qc6RDe64ha4giSnydupCtFzDMY29Q5mtQOy6H2QnDlID0jgYJINDzdVZEKZeJkvuDi7YqH_Kt5TZFRnm75InindpBO9vj10O2lY-u2cFb4lCTOGc7m-ZGtwbmKxQ1AqOKUvSxSL5Hg8VxMayHU8QUSmtaofQfMVC6pmZ-I1PYlFvnI0vuf02Z51w1FK8nIfgJSPBuPdW-xExdUgFiWV2ZIR1CA1PfUANVP16O_XNSYOiAdG5DH2FwZOkSxj2Kw7l7Kr3Ldl1zTznUQbmm7Gcsxv1K8AfXMmG0eTW918AZ4tYzpRpzwP_eHFZq15Z5wB16M130K1LskSWFZB9o8zOE_46bnFWeg.stOZpvTByhGO7oy0krbqYw",
+    "deviceKey" : "ap-southeast-1_b1d8e257-abb7-4a18-a9a4-8ff860a52b40",
+    "deviceGroupKey" : "8c55ab24-9bae-4a63-8e1c-cbdb10a55648"
   },
-  "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTRlZjRhNDg2ODcyNDAwMTU0Y2MxOTMiLCJpYXQiOjE3ODc0NDQ2MDl9.MU5jPst5NomTeRxuJJQP-QtjXe7nO_oYqc1K60KIsy8"
+  "user" : [ {
+    "username" : "01-83333",
+    "email" : "jayron.bato_cheqsystems@aboitizpower.com",
+    "firstName" : "Jayron Bato",
+    "lastName" : "Bato",
+    "fullName" : "Jayron",
+    "phoneNumber" : "+6309999999999",
+    "role" : [ "mrs_apdu_admin" ],
+    "du" : "DLPC",
+    "generationCode" : "83333",
+    "userStatus" : "CONFIRMED",
+    "enabled" : true,
+    "userCreateDate" : "2026-11-11T05:52:29.627Z",
+    "userLastModifiedDate" : "2026-11-13T05:11:51.884Z",
+    "mrStatus" : "ACTIVE",
+    "contractor" : null,
+    "customAttributes" : {
+      "custom:generation-code" : "83333",
+      "custom:role" : "[\"mrs_apdu_admin\"]",
+      "custom:du" : "DLPC"
+    }
+  } ]
 }

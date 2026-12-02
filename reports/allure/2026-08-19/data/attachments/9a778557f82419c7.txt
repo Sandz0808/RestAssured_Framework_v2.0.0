@@ -1,5 +1,0 @@
-========== HTTP ENFORCEMENT ==========
-Endpoint : http://thinking-tester-contact-list.herokuapp.com
-Method   : GET
-Status Code  : 200
-Response Time: 956 ms

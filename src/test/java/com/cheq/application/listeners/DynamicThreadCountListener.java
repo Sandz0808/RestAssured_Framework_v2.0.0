@@ -12,7 +12,10 @@ public class DynamicThreadCountListener implements IAlterSuiteListener {
     public void alter(List<XmlSuite> suites) {
 
         String environment =
-                System.getProperty("config", "staging");
+                System.getProperty(
+                        "env",
+                        System.getProperty("config", "staging")
+                );
 
         ConfigReader.loadProperties(environment);
 

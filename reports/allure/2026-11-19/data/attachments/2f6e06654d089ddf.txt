@@ -1,0 +1,4 @@
+Status Code  : 500
+Response Time : 274 ms
+Verifying Success Status Code. Expected: 200
+Status Code verification failed.

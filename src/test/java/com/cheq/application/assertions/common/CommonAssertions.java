@@ -123,6 +123,7 @@ public class CommonAssertions {
 
             log.info("Response Body verification passed.");
 
+
         } catch (AssertionError e) {
 
             log.error("Response Body verification failed.", e);

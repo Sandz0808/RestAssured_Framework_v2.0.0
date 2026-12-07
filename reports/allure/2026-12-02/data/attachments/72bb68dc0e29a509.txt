@@ -1,0 +1,21 @@
+PLAID STATUS: 200
+PLAID RESPONSE: {
+    "expiration": "2026-12-02T13:19:22Z",
+    "hosted_link_url": "https://secure.plaid.com/hl/lsp51474oq84q09n163s0sp040s8p9pso3",
+    "link_token": "link-sandbox-c06929bd-39d5-4a61-8f5f-c595f3c4cfb8",
+    "request_id": "5f6e2f9e9871448"
+}
+Verifying Success Status Code. Expected: 200
+Status Code verification passed.
+Verifying Header: Content-Type
+Header 'Content-Type' verification passed.
+Verifying field 'link_token' exists.
+Field 'link_token' existence verification passed.
+Verifying field 'expiration' exists.
+Field 'expiration' existence verification passed.
+Verifying field 'request_id' exists.
+Field 'request_id' existence verification passed.
+Verifying field 'hosted_link_url' exists.
+Field 'hosted_link_url' existence verification passed.
+Verifying Response Body.
+Response Body verification passed.

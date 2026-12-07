@@ -1,4 +1,0 @@
-  Status Code  : 401
- Response  Time  : 167 ms
-Verifying Success Status Code. Expected: 200
-Status Code verification failed.

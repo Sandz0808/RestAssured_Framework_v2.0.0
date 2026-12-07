@@ -1,0 +1,2 @@
+Field Name : public_token
+Actual Value: public-sandbox-e8352929-5b6f-4f47-9d32-2f4dff9e118b

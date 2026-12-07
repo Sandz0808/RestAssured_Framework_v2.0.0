@@ -1,4 +1,0 @@
- Status Code: 400
-Response Time: 169 ms
-Verifying Success Status Code. Expected: 200
-Status Code verification failed.

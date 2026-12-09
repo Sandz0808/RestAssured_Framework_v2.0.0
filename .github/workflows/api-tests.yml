@@ -263,7 +263,8 @@
 
         - name: Generate test summary
           run: |
-            python scripts/generate_test_summary.py \
+            # python scripts/generate_test_summary.py \
+            python scripts/api_test_result_etl.py \
               target/allure-results \
               target/test-summary.json
 

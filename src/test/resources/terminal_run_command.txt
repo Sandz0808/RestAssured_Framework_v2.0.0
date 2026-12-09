@@ -99,3 +99,5 @@ CHECK THE REPORT
 
 //
 https://sandz0808.github.io/RestAssured_Framework_v2.0.0/test-summary.json
+
+https://sandz0808.github.io/RestAssured_Framework_v2.0.0/test-summary.json

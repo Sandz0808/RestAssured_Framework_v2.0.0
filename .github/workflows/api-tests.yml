@@ -241,6 +241,9 @@
       needs: generate-allure
       if: always()
 
+      permissions:
+        contents: write
+
       steps:
 
         - name: Checkout repository
@@ -293,6 +296,39 @@
             name: test-summary-run-${{ github.run_number }}
             path: target/test-summary.json
             retention-days: 7
+
+        # --------------------------------------------------------
+        # PUBLISH TEST SUMMARY TO "reports" BRANCH (git-readable)
+        # --------------------------------------------------------
+
+        - name: Publish test summary to reports branch
+          if: always()
+          continue-on-error: true
+          run: |
+            if [ ! -f target/test-summary.json ]; then
+              echo "test-summary.json not found; nothing to publish."
+              exit 0
+            fi
+
+            cp target/test-summary.json "$RUNNER_TEMP/test-summary.json"
+
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+            if git fetch origin reports; then
+              git checkout -B reports FETCH_HEAD
+            else
+              git checkout --orphan reports
+              git rm -rf . -q
+            fi
+
+            mkdir -p summaries
+            cp "$RUNNER_TEMP/test-summary.json" \
+              "summaries/run-${{ github.run_number }}-attempt-${{ github.run_attempt }}.json"
+
+            git add summaries
+            git commit -m "Test summary for run ${{ github.run_number }} (${TEST_ENVIRONMENT}/${TEST_TYPE})"
+            git push origin reports
 
 
         # ========================================================
